@@ -1,0 +1,18 @@
+Local demonstration only. An isolated copy was changed to treat equality as overspending. The original code retained the correct boundary.
+F
+======================================================================
+FAIL: test_budget_boundaries (test_fintrack.TestRules.test_budget_boundaries)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/tmphn4ffvfg/test_fintrack.py", line 15, in test_budget_boundaries
+    for spent,status in [(99,"Healthy"),(100,"Reached"),(101,"Exceeded")]: self.assertEqual(utilization(spent,100)[1],status)
+                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Exceeded' != 'Reached'
+- Exceeded
++ Reached
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (failures=1)

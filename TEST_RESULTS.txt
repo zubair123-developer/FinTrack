@@ -1,0 +1,19 @@
+test_analytics (test_fintrack.TestIntegration.test_analytics) ... ok
+test_auth (test_fintrack.TestIntegration.test_auth) ... ok
+test_claims_and_export (test_fintrack.TestIntegration.test_claims_and_export) ... ok
+test_isolation (test_fintrack.TestIntegration.test_isolation) ... ok
+test_overall_budget (test_fintrack.TestIntegration.test_overall_budget) ... ok
+test_workflow (test_fintrack.TestIntegration.test_workflow) ... ok
+test_amounts (test_fintrack.TestRules.test_amounts) ... ok
+test_budget_boundaries (test_fintrack.TestRules.test_budget_boundaries) ... ok
+test_date (test_fintrack.TestRules.test_date) ... ok
+test_hash (test_fintrack.TestRules.test_hash) ... ok
+test_totals (test_fintrack.TestRules.test_totals) ... ok
+test_iso_week_across_calendar_year (test_periods.TestPeriods.test_iso_week_across_calendar_year) ... ok
+test_pages_and_live_transaction (test_ui.TestDashboard.test_pages_and_live_transaction) ... 2026-12-08 13:18:19.783 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 2.584s
+
+OK
